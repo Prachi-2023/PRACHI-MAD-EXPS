@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Heading -->
+        <TextView
+            android:id="@+id/titleText"
+            android:text="@string/heading_text"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1A237E"
+            android:layout_marginBottom="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"/>
+
+        <!-- Name -->
+        <EditText
+            android:id="@+id/editName"
+            android:hint="@string/hint_name"
+            android:inputType="textPersonName"
+            android:autofillHints="name"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#757575"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Email -->
+        <EditText
+            android:id="@+id/editEmail"
+            android:hint="@string/hint_email"
+            android:inputType="textEmailAddress"
+            android:autofillHints="emailAddress"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#757575"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Age -->
+        <EditText
+            android:id="@+id/editAge"
+            android:hint="@string/hint_age"
+            android:inputType="number"
+            android:autofillHints="none"
+            android:textSize="18sp"
+            android:padding="12dp"
+            android:textColor="#000000"
+            android:textColorHint="#757575"
+            android:layout_marginBottom="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Save Button -->
+        <Button
+            android:id="@+id/btnSave"
+            android:text="@string/btn_save"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#4CAF50"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Load Button -->
+        <Button
+            android:id="@+id/btnLoad"
+            android:text="@string/btn_load"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2196F3"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Clear Button -->
+        <Button
+            android:id="@+id/btnClear"
+            android:text="@string/btn_clear"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#F44336"
+            android:layout_marginBottom="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <!-- Output -->
+        <TextView
+            android:id="@+id/textView"
+            android:text="@string/default_output"
+            android:textSize="18sp"
+            android:textColor="#333333"
+            android:padding="16dp"
+            android:layout_marginTop="10dp"
+            android:background="#E3F2FD"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textAlignment="center"/>
+
+    </LinearLayout>
+</ScrollView>

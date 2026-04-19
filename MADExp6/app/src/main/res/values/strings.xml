@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">MADExp6</string>
+    <string name="health_tracker">Health Tracker</string>
+    <string name="fetch_data">Fetch Data</string>
+    <string name="no_health_data">No health data to show</string>
+
+    <!-- Data Labels -->
+    <string name="name_format">Name: %1$s</string>
+    <string name="date_format">Date: %1$s</string>
+    <string name="bp_format">BP: %1$s</string>
+    <string name="sugar_format">Sugar: %1$s</string>
+    <string name="weight_format">Weight: %1$s</string>
+    <string name="steps_format">Steps: %1$d</string>
+
+    <!-- Error/Status Messages -->
+    <string name="error_fetch_failed">Failed: %1$d</string>
+    <string name="error_message">Error: %1$s</string>
+    <string name="no_data_found">No data found.</string>
+</resources>

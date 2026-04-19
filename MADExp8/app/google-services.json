@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "463019097192",
+    "project_id": "madexp8-c0259",
+    "storage_bucket": "madexp8-c0259.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:463019097192:android:0d73acd71a837e58510fdd",
+        "android_client_info": {
+          "package_name": "com.example.madexp8"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBZQhRKTHlEDtv3UPVUMhPpdjRt9EKp3ME"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

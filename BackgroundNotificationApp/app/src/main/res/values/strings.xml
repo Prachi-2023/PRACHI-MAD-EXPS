@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">BackgroundNotificationApp</string>
+    <string name="background_service_title">Background Service</string>
+    <string name="service_description">Tap below to start a continuous background task that sends periodic notifications.</string>
+    <string name="start_service">Start Service</string>
+    <string name="stop_service">Stop Service</string>
+    <string name="service_icon_description">Service Icon</string>
+    <string name="status_stopped">Status: Stopped</string>
+    <string name="status_running">Status: Running</string>
+    <string name="status_error">Status: Error</string>
+</resources>

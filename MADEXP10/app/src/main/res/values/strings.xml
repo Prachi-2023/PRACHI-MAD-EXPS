@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Care Records Manager</string>
+    <string name="hint_name">Full Name</string>
+    <string name="hint_age">Age (Years)</string>
+    <string name="hint_condition">Medical Condition</string>
+    <string name="hint_medication">Medications</string>
+    <string name="hint_notes">Additional Notes</string>
+    <string name="btn_add_elderly">Save Record</string>
+    <string name="title_add_new">Add New Record</string>
+    <string name="title_records">Care History</string>
+    <string name="desc_delete">Delete Record</string>
+    <string name="age_format">Age: %1$d</string>
+    <string name="condition_format">Condition: %1$s</string>
+</resources>

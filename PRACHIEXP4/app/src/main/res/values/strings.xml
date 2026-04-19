@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">PRACHIEXP4</string>
+    <string name="heading_text">SMART ELDERLY CARE</string>
+    <string name="welcome_user">Welcome User</string>
+    <string name="emergency_help">EMERGENCY HELP</string>
+    <string name="night_easy_mode">Night / Easy Mode</string>
+    <string name="emergency_alert_sent">Emergency Alert Sent!</string>
+    <string name="calling_caregiver">Calling Caregiver...</string>
+    <string name="medicine_time_msg">Time to Take Medicine</string>
+    <string name="medicine_time_toast">Medicine Time!</string>
+    <string name="voice_assistant_activated">Voice Assistant Activated</string>
+    <string name="caregiver_contacts">Caregiver Contacts</string>
+    <string name="close">Close</string>
+    <string name="exit_app">Exit App</string>
+    <string name="exit_confirm">Do you want to exit?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+</resources>

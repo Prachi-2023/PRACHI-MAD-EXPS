@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">User Data Storage</string>
+    <string name="heading_text">User Data Storage using SharedPreferences</string>
+    <string name="hint_name">Enter Name</string>
+    <string name="hint_email">Enter Email</string>
+    <string name="hint_age">Enter Age</string>
+    <string name="btn_save">Save Data</string>
+    <string name="btn_load">Load Data</string>
+    <string name="btn_clear">Clear Data</string>
+    <string name="default_output">Stored Data will appear here</string>
+    <string name="toast_fill_all_fields">Please fill all fields</string>
+    <string name="toast_data_saved">Data Saved!</string>
+    <string name="toast_data_loaded">Data Loaded!</string>
+    <string name="toast_data_cleared">Data Cleared!</string>
+    <string name="data_cleared_msg">Data Cleared</string>
+    <string name="display_format">👤 Name: %1$s\n📧 Email: %2$s\n🎂 Age: %3$d</string>
+</resources>
